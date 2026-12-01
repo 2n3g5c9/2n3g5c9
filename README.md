@@ -1,8 +1,9 @@
-## Hey there! 👋🏼
+## Marc Molina
 
-[`🌐 website`](https://www.marcm.dev/) [`📧 email`](mailto:hello@marcm.dev) [
-`💼 linkedin`](https://linkedin.com/in/marc-molina)
+**Software Engineer · London**
 
-I'm a **Software Engineer** from **London 🇬🇧**, specializing in building secure, scalable systems with mission-critical reliability.
+Deterministic infrastructure and security systems. Ten years in London and Paris designing core platforms, high-throughput backends, and defensive tooling across Go, Rust, Nix, Kubernetes, and Linux.
 
-This account is only used for side-projects, and most of them are private, for now.
+[marcm.dev](https://marcm.dev) · [Email](mailto:hello@marcm.dev) · [LinkedIn](https://www.linkedin.com/in/marc-molina)
+
+I use this account for side projects and keep most repositories private.

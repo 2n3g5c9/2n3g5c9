@@ -15,6 +15,4 @@ Ten years in London and Paris designing core platforms, high-throughput backends
 - **Security & Information Theory:** [Linux](https://www.kernel.org/) hardening, workload identity, kernel defense, and probabilistic R&D.
 - **Data & AI Platforms:** [Apache Kafka](https://kafka.apache.org/), [Apache Spark](https://spark.apache.org/), data lakes, anomaly detection, and [PyTorch](https://pytorch.org/).
 
-[marcm.dev](https://marcm.dev) · [Email](mailto:hello@marcm.dev) · [LinkedIn](https://www.linkedin.com/in/marc-molina)
-
 > I use this account for side projects and keep most repositories private.

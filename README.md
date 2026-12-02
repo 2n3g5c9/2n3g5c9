@@ -14,5 +14,3 @@ Ten years in London and Paris designing core platforms, high-throughput backends
 - **Deterministic Infrastructure & SRE:** [Nix](https://nixos.org/), [Kubernetes](https://kubernetes.io/), [OpenTofu](https://opentofu.org/), and [Pulumi](https://www.pulumi.com/) fleets; SLOs and [OpenTelemetry](https://opentelemetry.io/).
 - **Security & Information Theory:** [Linux](https://www.kernel.org/) hardening, workload identity, kernel defense, and probabilistic R&D.
 - **Data & AI Platforms:** [Apache Kafka](https://kafka.apache.org/), [Apache Spark](https://spark.apache.org/), data lakes, anomaly detection, and [PyTorch](https://pytorch.org/).
-
-> I use this account for side projects and keep most repositories private.
